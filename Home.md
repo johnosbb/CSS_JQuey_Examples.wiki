@@ -35,5 +35,17 @@ Some elements have states like the link for example, we access these with ':'
 
 `<a href="www.google.ie">This is google</a>` 
 
+## Selecting Nested Elements
+
+`        p strong i {`
+          `color: green;  `
+        `}`
+
+`    <p class="yellowstuff">Lorem, ipsum dolor sit amet consectetur adipisicing elit.`
+         `Quibusdam magni repudiandae libero minima voluptatem at accusamus perferendis labore, `
+         `facilis tenetur molestias cupiditate delectus dolore voluptatibus totam, non soluta suscipit enim.`
+         `<i>This is italics</i>`
+         `<strong>This is <i>green</i> string that is strong</strong>`
+         `This is a paragraph</p>`
 
 
