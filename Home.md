@@ -16,7 +16,7 @@ Affects all h1
 
 ## Select item by Class
 
-Affects all elements with a class of blue
+Affects all elements with a class of blue, we can also have more that one class in an element
 
 `        .blue`
         `{`
@@ -25,6 +25,7 @@ Affects all elements with a class of blue
 
 `<body>`
     `<h1 class="blue" style="font-size: 10px;"  > First H1  </h1>`
+    `<h1 class="yellowstuff farright> Second H1 </h1>`
 `</body>`
 `</html>`
 
