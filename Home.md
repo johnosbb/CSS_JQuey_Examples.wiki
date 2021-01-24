@@ -78,4 +78,11 @@ Some elements have states like the link for example, we access these with ':'
          `<strong>This is <i>green</i> string that is strong</strong>`
          `This is a paragraph</p>`
 
+## Grouping Selectors
 
+We can group selectors as follows
+
+`        h3,div {`
+            `color: rgba(255,255,30,0.5)`
+        `}`
+Selects all h3s and divs and applies the colour.
