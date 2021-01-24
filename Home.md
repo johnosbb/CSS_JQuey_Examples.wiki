@@ -14,6 +14,21 @@ Affects all h1
 `</body>`
 `</html>`
 
+## Select item by Class
+
+Affects all elements with a class of blue
+
+`        .blue`
+        `{`
+            `text-decoration: underline;`
+        `}`
+
+`<body>`
+    `<h1 class="blue" style="font-size: 10px;"  > First H1  </h1>`
+`</body>`
+`</html>`
+
+
 ## Select item by ID
 
 `        #first-header`
