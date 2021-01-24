@@ -26,5 +26,14 @@
 `</body>`
 `</html>`
 
+## Element States
+Some elements have states like the link for example, we access these with ':'
+
+`        a:hover {`
+            `color: rgba(255, 0, 106, 0.5);`
+        `}`
+
+`<a href="www.google.ie">This is google</a>` 
+
 
 
