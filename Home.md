@@ -88,7 +88,7 @@ We can group selectors as follows
 Selects all h3s and divs and applies the color.
 
 ##Div Elements
-By default, DIV elements are block elements. They will occupy all of the available space.
+By default, DIV elements are block elements. This places one underneath another and they will occupy all of the available space.
 
 We can modify this by using the inline modifier
 
@@ -97,6 +97,7 @@ We can modify this by using the inline modifier
             `border: 1px solid  rgba(255, 0, 106, 0.5)`
         `}`
 
-This places one underneath another but space is restricted to border the enclosed text.
+This places them adjacent to one another, but space is restricted to border the enclosed text.
+
 
 
