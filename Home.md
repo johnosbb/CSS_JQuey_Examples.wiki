@@ -100,4 +100,22 @@ We can modify this by using the inline modifier
 This places them adjacent to one another, but space is restricted to border the enclosed text.
 
 
+## Box Styling
+The shadow creates either an inner or outter shadow. X offset, Y offset, amount to blur color
+
+`        #box {`
+            `width: 200px;`
+            `height: 200px;`
+            `background-image: url("./chewy.jpg");`
+            `background-position: center center;`
+            `background-size: cover;`
+            `border: 2px solid black;`
+            `border-radius: 0 50% 0 50%;`
+            `box-shadow: 2px 2px 5px inset  rgb(32, 29, 29);`
+
+        `}`
+
+`<body>`
+    `<div id="box"></div>`
+
 
