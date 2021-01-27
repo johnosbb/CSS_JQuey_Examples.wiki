@@ -101,6 +101,7 @@ This places them adjacent to one another, but space is restricted to border the 
 
 
 ## Box Styling
+### With Shadow
 The shadow creates either an inner or outter shadow. X offset, Y offset, amount to blur color
 
 `        #box {`
@@ -118,4 +119,14 @@ The shadow creates either an inner or outter shadow. X offset, Y offset, amount 
 `<body>`
     `<div id="box"></div>`
 
+### Centered
 
+`        #simplecenteredbox {`
+            `width: 200px;`
+            `height: 200px;`
+            `border: 2px solid black;`
+            `padding: 10px 10px 10px 10px;`
+            `margin: auto;`
+            `display: block;`
+
+        `}`
