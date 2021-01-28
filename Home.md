@@ -130,3 +130,18 @@ The shadow creates either an inner or outter shadow. X offset, Y offset, amount 
             `display: block;`
 
         `}`
+
+### Opaque Overlays
+
+There are two approaches, the first, make the entire box opaque, the second, make the background colour opaque
+
+`        #opaguebox {`
+            `width: 200px;`
+            `height: 200px;`
+            `background-color: rgba(0,20, 255, 0.5);           `
+            `border: 2px solid black;`
+            `padding: 10px 10px 10px 10px;`
+            `margin: auto;`
+            `display: block;`
+            `/* opacity: 0.5; */`
+        `}`
