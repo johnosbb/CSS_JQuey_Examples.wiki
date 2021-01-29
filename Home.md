@@ -4,15 +4,15 @@
 
 Affects all h1
 
-`        h1`
-        `{`
-            `text-decoration: underline;`
-        `}`
+```        h1```
+        ```{```
+            ```text-decoration: underline;```
+        ```}```
 
-`<body>`
-    `<h1 style="font-size: 10px;"  > First H1  </h1>`
-`</body>`
-`</html>`
+```<body>```
+    ```<h1 style="font-size: 10px;"  > First H1  </h1>```
+```</body>```
+```</html>```
 
 ## Select item by Class
 
