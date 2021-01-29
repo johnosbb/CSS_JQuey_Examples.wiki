@@ -3,7 +3,7 @@
 ## Select item by Type
 
 Affects all h1
-'''html
+```html
 ```        h1```
         ```{```
             ```text-decoration: underline;```
@@ -150,15 +150,15 @@ There are two approaches, the first, make the entire box opaque, the second, mak
 # JQuery Example
 
 ## Loading JQuery from CDN
-
-`    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>`
-    `<script>`
-      `$(document).ready(function () {`
-        `// jQuery in here`
-        `console.log("JQuery has loaded");`
+'''js
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>
+<script>
+$(document).ready(function () {
+        // jQuery in here
+        console.log("JQuery has loaded");
     
-    `</script>`
-
+</script>
+'''
 ## Select by element type and changing text
 ```html
 `    <h1 class="aheader" id="header_2">Header 2 default</h1>`
