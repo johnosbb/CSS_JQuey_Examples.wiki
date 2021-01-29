@@ -145,3 +145,25 @@ There are two approaches, the first, make the entire box opaque, the second, mak
             `display: block;`
             `/* opacity: 0.5; */`
         `}`
+
+# JQuery Example
+
+## Loading JQuery from CDN
+
+`    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>`
+    `<script>`
+      `$(document).ready(function () {`
+        `// jQuery in here`
+        `console.log("JQuery has loaded");`
+    
+    `</script>`
+
+## Select by element type and changing text
+```html
+`    <h1 class="aheader" id="header_2">Header 2 default</h1>`
+
+    `<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit itaque, nulla hic cum a magni nostrum voluptates asperiores maiores, recusandae vero quasi dolorum architecto voluptatem dolorem, beatae labore omnis facere.`
+    `</p>`
+```
+    `$("h1").text("This is the new text")`
+
