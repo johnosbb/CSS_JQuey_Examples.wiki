@@ -3,7 +3,7 @@
 ## Select item by Type
 
 Affects all h1
-
+'''html
 ```        h1```
         ```{```
             ```text-decoration: underline;```
@@ -13,6 +13,7 @@ Affects all h1
     ```<h1 style="font-size: 10px;"  > First H1  </h1>```
 ```</body>```
 ```</html>```
+'''
 
 ## Select item by Class
 
