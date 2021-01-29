@@ -101,46 +101,25 @@ p strong i {
 
 We can group selectors as follows
 
-````css
+```css
 h3,
 div {
   color: rgba(255, 255, 30, 0.5);
 }
-``` Selects all h3s and divs and applies the color. ##Div Elements By default,
-DIV
-  elements
-  are
-  block
-  elements.
-  This
-  places
-  one
-  underneath
-  another
-  and
-  they
-  will
-  occupy
-  all
-  of
-  the
-  available
-  space.
-  We
-  can
-  modify
-  this
-  by
-  using
-  the
-  inline
-  modifier
-  ```css
-  div {
+```
+
+### Selects all h3s and divs and applies the color.
+
+## Div Elements
+
+By default, DIV elements are block elements. This places one underneath another and they will occupy all of the available space. We can modify this by using the inline modifier
+
+```css
+div {
   display: inline;
   border: 1px solid rgba(255, 0, 106, 0.5);
 }
-````
+```
 
 This places them adjacent to one another, but space is restricted to border the enclosed text.
 
