@@ -182,7 +182,7 @@ There are two approaches, the first, make the entire box opaque, the second, mak
 
 ## Loading JQuery from CDN
 
-'''js
+```js
 
 <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>
 <script>
@@ -191,7 +191,7 @@ $(document).ready(function () {
         console.log("JQuery has loaded");
     
 </script>
-
+```
 ## Select by element type and changing text
 
 ```html
