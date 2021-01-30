@@ -212,3 +212,15 @@ We can also change the actual html
 ```js
 $("h1").html(<b>This text is bold</b>)
 ```
+## Getting and setting an input element
+
+
+```html
+ <input type="text" value="This is the default value">
+```
+```js
+        $("h1").text("This is the new text")
+        const value = $("input").val();
+        console.log(value);
+        $("input").val("This is the new text");
+```
