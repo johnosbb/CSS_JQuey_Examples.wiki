@@ -204,6 +204,11 @@ $(document).ready(function () {
 </p>
 ```
 
+
 ```js
 $("h1").text("This is the new text");
+```
+We can also change the actual html
+```js
+$("h1").html(<b>This text is bold</b>)
 ```
