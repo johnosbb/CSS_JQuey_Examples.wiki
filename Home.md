@@ -212,6 +212,19 @@ We can also change the actual html
 ```js
 $("h1").html(<b>This text is bold</b>)
 ```
+
+
+we can select by class by using the class . notation, for example
+
+```js
+$(.classname).text("New text value")
+```
+And by ID also using the # notation
+
+```js
+$("#myid").text("This is new text")
+```
+
 ## Getting and setting an input element
 
 
@@ -223,4 +236,27 @@ $("h1").html(<b>This text is bold</b>)
         const value = $("input").val();
         console.log(value);
         $("input").val("This is the new text");
+```
+## Appending to an element
+```html
+    <p class="short_paragraph">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit itaque, nulla hic cum a magni nostrum voluptates asperiores maiores, recusandae vero quasi dolorum architecto voluptatem dolorem, beatae labore omnis facere.
+    </p>
+```
+```js
+        $(".short_paragraph").append("Adding some text at the end");
+```
+## Chaining
+We can chain JQuery methods
+
+```js
+        $(".short_paragraph")
+         .append(" adding some text at the end");
+         .prepend("Adding some text at the start ");
+```
+## Inserting Before and After
+
+We can use the before and after constructs to insert elemements at specific points.
+```js
+        $("#header_2").before("<h1>New header before this one</h1>");
+        $("#header_2").after("<h1>New header after this one</h1>");
 ```
