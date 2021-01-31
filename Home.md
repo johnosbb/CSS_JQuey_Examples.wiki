@@ -260,3 +260,27 @@ We can use the before and after constructs to insert elemements at specific poin
         $("#header_2").before("<h1>New header before this one</h1>");
         $("#header_2").after("<h1>New header after this one</h1>");
 ```
+
+## Removing elements
+
+We can remove elements with the remove method. for example
+
+```js
+     $("div p.middle-paragraph").remove
+```
+Select all paragraphs with the class middle-paragraph which are inside a div and delete them.
+
+We can also empty a parent of all child elements and replace then with something else:
+
+```js
+     $("div#myparent").empty().html("<h3>Hello header 3 </h3>");
+```
+
+```html
+    <div class="parent" id="myparent">
+    <p class="short_paragraph">Lorem ipsum dolor sit amet <b>consectetur</b> adipisicing elit. Fugit itaque, nulla hic cum a magni nostrum voluptates asperiores maiores, recusandae vero quasi dolorum architecto voluptatem dolorem, beatae labore omnis facere.
+
+    </p>
+```
+
+
