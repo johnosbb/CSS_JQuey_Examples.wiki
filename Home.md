@@ -283,4 +283,17 @@ We can also empty a parent of all child elements and replace then with something
     </p>
 ```
 
+## Event Listeners
+We can use JQuery to assign event listeners to certain items: There are a number of different ways:
+
+```html
+      <button class="button-class">Mybutton</button>
+```
+
+```js
+        $(document).on("click","button.button-class",function () {
+            console.log("Button was clicked");
+        })
+```
+
 
