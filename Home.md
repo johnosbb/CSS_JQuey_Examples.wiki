@@ -291,6 +291,14 @@ We can use JQuery to assign event listeners to certain items: There are a number
 ```
 
 ```js
+        $("button").click(function () {
+            console.log("Button was clicked");
+        })
+
+        $("button").on("click", function () {
+            console.log("Button was clicked");
+        })
+
         $(document).on("click","button.button-class",function () {
             console.log("Button was clicked");
         })
