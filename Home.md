@@ -1,3 +1,4 @@
+[[CSS]]
 # CSS Examples
 
 ## Select item by Type
@@ -304,4 +305,16 @@ We can use JQuery to assign event listeners to certain items: There are a number
         })
 ```
 
+# The This Keyword
+The this keyword can refer to the containing JQuery selector
+```html
+  <input type="text" class="text-input" value="This is the default value">
+```
+```js
+        console.log($(".text-input"));
+        $(".text-input").on("keyup", function() {
+            console.log("old test: " + $(this).val())
+            $(this).val("Changed by this Keyword")
 
+        })
+```
