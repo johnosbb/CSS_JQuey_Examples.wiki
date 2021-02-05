@@ -157,3 +157,12 @@ We can use a name as a selector in JQuery, the focus method detects entry into a
           console.log("You blured away from this area");
         })
 ```
+
+# Preventing Default Behaviour
+We can prevent the default behaviour of any event emitting element by using: preventDefault()
+```js
+        $("button").on("click", function (event) {
+            event.preventDefaul()
+            console.log("Button will not work");
+        })
+```
