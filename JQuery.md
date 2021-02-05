@@ -166,3 +166,15 @@ We can prevent the default behaviour of any event emitting element by using: pre
             console.log("Button will not work");
         })
 ```
+
+# Hiding and Revealing Elements
+``` html
+    <input type="text" name="mytextbox" class="text-input" value="This is the default value">
+```
+```js
+        $("[name='mytextbox']").hide();
+       
+
+
+       $("[name='mytextbox']").show();
+```
