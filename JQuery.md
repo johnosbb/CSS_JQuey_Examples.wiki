@@ -139,3 +139,21 @@ The this keyword can refer to the containing JQuery selector
 
         })
 ```
+
+
+# Focus Events
+We can use a name as a selector in JQuery, the focus method detects entry into an element, the blur event detects exit from that area
+
+``` html
+    <input type="text" name="mytextbox" class="text-input" value="This is the default value">
+```
+```js
+        $("[name='mytextbox']").on("focus", function () {
+          console.log("You focused on this area");
+        })
+
+
+       $("[name='mytextbox']").on("blur", function () {
+          console.log("You blured away from this area");
+        })
+```
