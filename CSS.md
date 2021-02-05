@@ -165,7 +165,7 @@ The shadow creates either an inner or outter shadow. X offset, Y offset, amount 
 
 ### Opaque Overlays
 
-There are two approaches, the first, make the entire box opaque, the second, make the background colour opaque
+There are two approaches, the first, make the entire box opaque, the second, make the background color opaque
 
 ```css
 #opaguebox {
