@@ -178,3 +178,37 @@ We can prevent the default behaviour of any event emitting element by using: pre
 
        $("[name='mytextbox']").show();
 ```
+# Adding, Removing, and Toggling Classes
+```html
+
+      .box1 {
+        width: 100px;
+        height: 100px;
+        background-color: black;
+      }
+
+      .box2 {
+        width: 100px;
+        height: 100px;
+        background-color: black;
+      }
+
+      .blue {
+        width: 200px;
+        height: 200px;
+        background-color: blue;
+      }
+```
+
+```js
+        $(".make-style-blue").on("click", function () {
+          console.log("Style Button for blue  was clicked");
+          $("#box_2").addClass("blue");
+        });
+
+        $(".toggle-style-blue").on("click", function () {
+          console.log("Style Button for blue  was toggled");
+          // $(".box2").removeClass("box2");
+          $("#box_2").toggleClass("blue");
+        });
+```
