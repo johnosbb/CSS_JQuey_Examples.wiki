@@ -179,6 +179,8 @@ We can prevent the default behaviour of any event emitting element by using: pre
        $("[name='mytextbox']").show();
 ```
 # Adding, Removing, and Toggling Classes
+Note for the examples below to work the order of the definition of the style is important. So we define blue after box1 and box2.
+
 ```html
 
       .box1 {
@@ -207,8 +209,7 @@ We can prevent the default behaviour of any event emitting element by using: pre
         });
 
         $(".toggle-style-blue").on("click", function () {
-          console.log("Style Button for blue  was toggled");
-          // $(".box2").removeClass("box2");
+          console.log("Style Button for blue was toggled");
           $("#box_2").toggleClass("blue");
         });
 ```
