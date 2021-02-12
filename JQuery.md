@@ -229,13 +229,6 @@ Note for the examples below to work the order of the definition of the style is 
       Try Animation Fade Toggle
     </button>
     <div class="box" id="box_animation"></div>
-
-    <p>
-      Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit itaque,
-      nulla hic cum a magni nostrum voluptates asperiores maiores, recusandae
-      vero quasi dolorum architecto voluptatem dolorem, beatae labore omnis
-      facere.
-    </p>
 ```
 ```js
     <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>
@@ -264,4 +257,59 @@ Note for the examples below to work the order of the definition of the style is 
         });
       });
     </script>
+```
+
+
+## slide up and down
+```html
+    <style>
+      .box {
+        width: 100px;
+        height: 100px;
+        background-color: black;
+      }
+    </style>
+  </head>
+  <body>
+    <button class="button-slide1" id="change-slide" 1>
+      Try Slide Slide Up
+    </button>
+    <button class="button-slide2" id="change-slide2">
+      Try Slide Slide Down
+    </button>
+    <button class="button-slide3" id="change-slide3">
+      Try Slide Slide Toggle
+    </button>
+    <div class="box" id="box_Slide"></div>
+
+
+```
+
+```js
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>
+    <script>
+      $(document).ready(function () {
+        // jQuery in here
+        let delay = 1000;
+        console.log("JQuery has loaded");
+        const $box = $(".box");
+        const $button1 = $(".button-slide1");
+        const $button2 = $(".button-slide2");
+        const $button3 = $(".button-slide3");
+        console.log($box);
+        $button1.on("click", function () {
+          console.log("Clicked: Slide out");
+          $box.slideUp(delay);
+        });
+        $button2.on("click", function () {
+          console.log("Clicked: Slide Down");
+          $box.slideDown(delay);
+        });
+
+        $button3.on("click", function () {
+          console.log("Clicked: Slide Toggle");
+          $box.slideToggle(delay);
+        });
+      });
+
 ```
