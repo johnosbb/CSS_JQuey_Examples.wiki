@@ -313,3 +313,10 @@ Note for the examples below to work the order of the definition of the style is 
       });
 
 ```
+### Animation Callbacks
+These animations can also take a callback function;
+```js
+          $box.slideToggle(delay, function () {
+            console.log("Slide is complete");
+          });
+```
