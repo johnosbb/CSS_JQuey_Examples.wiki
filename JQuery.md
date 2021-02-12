@@ -213,3 +213,55 @@ Note for the examples below to work the order of the definition of the style is 
           $("#box_2").toggleClass("blue");
         });
 ```
+
+
+# Animations
+## Fading in and out
+```html
+  <body>
+    <button class="button-animation1" id="change-animation" 1>
+      Try Animation Fade Out
+    </button>
+    <button class="button-animation2" id="change-animation2">
+      Try Animation Fade In
+    </button>
+    <button class="button-animation3" id="change-animation3">
+      Try Animation Fade Toggle
+    </button>
+    <div class="box" id="box_animation"></div>
+
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit itaque,
+      nulla hic cum a magni nostrum voluptates asperiores maiores, recusandae
+      vero quasi dolorum architecto voluptatem dolorem, beatae labore omnis
+      facere.
+    </p>
+```
+```js
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>
+    <script>
+      $(document).ready(function () {
+        // jQuery in here
+        let delay = 5000;
+        console.log("JQuery has loaded");
+        const $box = $(".box");
+        const $button1 = $(".button-animation1");
+        const $button2 = $(".button-animation2");
+        const $button3 = $(".button-animation3");
+        console.log($box);
+        $button1.on("click", function () {
+          console.log("Clicked: Fade out");
+          $box.fadeOut(delay);
+        });
+        $button2.on("click", function () {
+          console.log("Clicked: Fade In");
+          $box.fadeIn(delay);
+        });
+
+        $button3.on("click", function () {
+          console.log("Clicked: Fade In");
+          $box.fadeToggle(delay);
+        });
+      });
+    </script>
+```
