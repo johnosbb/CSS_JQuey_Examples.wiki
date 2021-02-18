@@ -320,3 +320,26 @@ These animations can also take a callback function;
             console.log("Slide is complete");
           });
 ```
+
+### Each Operator
+```html
+    <div class="flex-container-window">
+      <div class="flex-container-header"></div>
+      <div class="flex-container-body">
+        <div class="flex-container-navigation"></div>
+        <div class="flex-container-main"></div>
+      </div>
+    </div>
+```
+```js
+    <script>
+      $(document).ready(function () {
+        // jQuery in here
+        $("div").each(function (index, element) {
+          console.log("element " + element + " " + index);
+
+          $(element).css("background-color", "red");
+        });
+      });
+    </script>
+```
