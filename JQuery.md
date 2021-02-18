@@ -343,3 +343,20 @@ These animations can also take a callback function;
       });
     </script>
 ```
+
+
+### Changing Attributes
+```html
+    <img class="chewy" src="chewy.jpg" width="500" height="600" />
+    <button class="button-change_attribute" id="change-attribute">
+      Change Image Attribute
+    </button>
+```
+
+
+```js
+       const $button4 = $(".button-change_attribute");
+        $button4.on("click", function () {
+          console.log("Clicked: Change attribute");
+          $("img").attr("width", "800");
+```
