@@ -48,8 +48,10 @@
 
       .flex-container-horizontal-wrap {
         display: flex;
-        flex-wrap: wrap; /* indicates the behaviour at the end of a line,  we can also reverse or use nowrap*/
-        /* The flex-flow property is a shorthand property for setting both the flex-direction and flex-wrap properties. */
+        flex-wrap: wrap; /* indicates the behaviour at the end of a line, 
+         we can also reverse or use nowrap*/
+        /* The flex-flow property is a shorthand property for setting both 
+           the flex-direction and flex-wrap properties. */
         background-color: rgb(49, 185, 155);
         flex-direction: row; /* places children horizontally */
       }
