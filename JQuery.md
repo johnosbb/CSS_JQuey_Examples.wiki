@@ -360,3 +360,11 @@ These animations can also take a callback function;
           console.log("Clicked: Change attribute");
           $("img").attr("width", "800");
 ```
+
+
+
+# Change the Contents of a Div Element
+```js
+  console.log($("#rx_devices").text()); //get the current value
+  $("#rx_devices").append("<p>Hello</p>); //change (append a new value)
+```
