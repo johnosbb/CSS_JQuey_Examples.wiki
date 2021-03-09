@@ -139,7 +139,14 @@ The this keyword can refer to the containing JQuery selector
 
         })
 ```
+Detecting changes and reporting using the 'THis' Keyword.
 
+```js
+$(".device").on("change", function () {
+  console.log($(this).val() + "You changed this area");
+
+});
+```
 
 # Focus Events
 We can use a name as a selector in JQuery, the focus method detects entry into an element, the blur event detects exit from that area
