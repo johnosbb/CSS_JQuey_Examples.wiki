@@ -350,6 +350,14 @@ These animations can also take a callback function;
       });
     </script>
 ```
+```js
+$(".flex-container-toolstrip-item").each(function (index) {
+  $(this).on("click", function () {
+    // For the boolean value
+    selectOption($(this));
+  });
+});
+```
 
 
 ### Changing Attributes
