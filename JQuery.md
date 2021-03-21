@@ -383,3 +383,37 @@ $(".flex-container-toolstrip-item").each(function (index) {
   console.log($("#rx_devices").text()); //get the current value
   $("#rx_devices").append("<p>Hello</p>); //change (append a new value)
 ```
+
+
+# Difference between DOM object and JQuery Object
+For Reference: [See this video](https://www.youtube.com/watch?v=i3h0e5t-xcc&list=PL3C_1qgacm_ru2DSraD0HHjvQg8D9V_9U&index=6)
+## JQuery Object
+A jQuery object is a Javascript object, which may or may not have anything to do with the DOM (usually it does). A jQuery object is a convenience wrapper around a DOM element in Javascript which is a method to manipulate the DOM which is a representation of the page which was created from an HTML file.
+## Dom Object
+The DOM represents the internal structure a browser has of an HTML document. Javascript (or other methods) can be used to manipulate that DOM, which in turn changes the visual render of the page. A DOM node and a DOM element are just two names for the same thing. A DOM element represents a visual or functional element on the page that was created from the original HTML document.
+## Getting the DOM object from the JQuery Object
+.get(n) returns the nth DOM element in a jQuery wrapper object
+```js
+$('input').get(0) // gives you the first <input> element in the DOM as if you called document.getElementById()
+```
+We can also use the syntax
+```js
+let $input = $('input');
+let name = input[0].name //  retrieves the name of the Dom Object pointed wrapped by $input.
+```
+We can also convert a Dom object into a JQuery object by wrapping it in ${}, for example.
+```js
+let jqueryObject = $(input[0]); 
+let anotherJQueryObject = $(document.getElementById("a"));
+```
+We can reference DOM methods with the get operator
+```js
+let conentsOfDOMObject  = $('input').get(0).innerHTML;
+```
+We can check if JQuery has matched any of our selectors by using the length property, for example
+```js
+if($('input').length == 1)
+{
+     let name = input[0].name;
+}
+```
