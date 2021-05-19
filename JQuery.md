@@ -383,7 +383,14 @@ $(".flex-container-toolstrip-item").each(function (index) {
   console.log($("#rx_devices").text()); //get the current value
   $("#rx_devices").append("<p>Hello</p>); //change (append a new value)
 ```
-
+```js
+$(document).ready(function(){
+    $("button").click(function(){
+        $("#pageTitle").html("<h1>Hello, World!</h1>");
+    });
+});
+</script>
+```
 
 # Difference between DOM object and JQuery Object
 For Reference: [See this video](https://www.youtube.com/watch?v=i3h0e5t-xcc&list=PL3C_1qgacm_ru2DSraD0HHjvQg8D9V_9U&index=6)
